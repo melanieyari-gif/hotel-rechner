@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotelpreis Rechner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hotelpreis Rechner</h1>
+
+        <label>Nächte:</label>
+        <input type="number" id="naechte">
+
+        <label>Preis pro Nacht (€):</label>
+        <input type="number" id="preis">
+
+        <label>Frühstück?</label>
+        <input type="checkbox" id="fruehstueck">
+        
+<label>Rabatt (%):</label>
+<input type="number" id="rabatt" value="0">
+
+<label>City Tax pro Nacht (€):</label>
+<input type="number" id="tax" value="5">
+        <button onclick="berechnen()">Berechnen</button>
+
+        <h2 id="ergebnis"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
